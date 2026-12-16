@@ -25,8 +25,8 @@ A simple and interactive **Text-to-Speech (TTS) web application** built with Pyt
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/hussain205/YOUR-REPOSITORY-NAME.git
-cd YOUR-REPOSITORY-NAME
+git clone https://github.com/hussain205/text-to-speech.git
+cd text-to-speech
 ```
 
 Replace `YOUR-REPOSITORY-NAME` with your actual repository name.
