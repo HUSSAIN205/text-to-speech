@@ -52,7 +52,7 @@ Keep your authentication token private and never commit it to GitHub.
 ### 4. Run the Application
 
 ```bash
-python -m streamlit run 4.py
+python -m streamlit run streamlit-tts.py
 ```
 
 Open the local URL displayed in your terminal. The ngrok public URL will also be available when the tunnel starts successfully.
